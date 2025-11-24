@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>성도위키 - 성도고 AI</title>
+</head>
+<body>
+  <h1>성도위키</h1>
+  <p>성도고 생활 정보 정리 사이트</p>
+
+  <!-- 여기에 위키 내용들 쭉쭉 들어갈 예정 -->
+
+  <!-- 🔽 나중에 여기 사이에 챗봇 스크립트 붙이면 됨 -->
+  <!-- <script src="https://..."></script> -->
+</body>
+</html>
